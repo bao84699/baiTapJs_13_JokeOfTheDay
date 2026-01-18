@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background-image: url(Copilot_20260118_195724.png);
+    font-family: "Inter";
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.box {
+    background-image: url(box.png);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    flex-direction: column;
+    width: 762px;
+    height: 442px;
+    background-size: cover;
+    border-radius: 110px;
+    font-weight: 800;
+    font-size: 36px;
+    color: #FFFFFF;
+    border: 2px solid #f5f5f533;
+    box-sizing: border-box;
+}
+
+.text {
+    width: 85%;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    text-align: center;
+    font-weight: 400;
+    font-size: 28px;
+}
+
+img {
+    width: 186px;
+    height: 71px;
+    border-radius: 47px;
+    border: 1px solid #f5f5f574;
+    cursor: pointer;
+}
+
+img:active {
+    transform: scale(0.9);
+}
